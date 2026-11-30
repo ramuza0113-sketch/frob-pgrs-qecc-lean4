@@ -5,7 +5,7 @@
 **Complete Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) Formal Verification of Explicit $s \times s$ Anti-Unitary NSC Matrices over $\mathbb{F}_{q^2}$ and Infinite Families of Multi-Block Frobenius-Twisted Projective GRS Quantum Stabilizer Codes**
 
 - **Author**: Katsutoshi Hashimoto (Independent Researcher, Kyoto, Japan · ORCID: [`0009-0009-8292-5085`](https://orcid.org/0009-0009-8292-5085))
-- **Preprint (Paper PDF)**: [`10.5281/zenodo.24674676`](https://doi.org/10.5281/zenodo.24674676) (Concept DOI: [`10.5281/zenodo.24674675`](https://doi.org/10.5281/zenodo.24674675))
+- **Preprint (Paper PDF `v1.0.1`)**: [`10.5281/zenodo.24679949`](https://doi.org/10.5281/zenodo.24679949) (Concept DOI: [`10.5281/zenodo.24674675`](https://doi.org/10.5281/zenodo.24674675))
 - **Software Archive (Lean 4 `v1.0.0`)**: [`10.5281/zenodo.24674087`](https://doi.org/10.5281/zenodo.24674087) (Concept DOI: [`10.5281/zenodo.24674086`](https://doi.org/10.5281/zenodo.24674086))
 - **Toolchain**: `leanprover/lean4:v4.35.0` · `mathlib4 @ v4.35.0` (`autoImplicit = false`)
 - **Verification Status**: **3,854 lines** across 5 strictly decoupled modules · **0 `sorry`** · **0 custom axioms** · **0 compiler warnings**

@@ -1,0 +1,16 @@
+name = "frob_pgrs_qecc"
+version = "0.1.0"
+keywords = ["math", "quantum-codes", "coding-theory"]
+defaultTargets = ["FrobPgrsQecc"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "FrobPgrsQecc"

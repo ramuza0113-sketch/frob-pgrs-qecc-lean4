@@ -1,0 +1,34 @@
+name: Lean 4 Formal Proof CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Lean 4 library (zero sorry, zero warnings)
+        uses: leanprover/lean-action@v1
+
+      - name: Kernel axiom audit (confirm absence of sorryAx and custom axioms)
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          OUTPUT=$(lake env lean scripts/verify_axioms.lean)
+          echo "$OUTPUT"
+          if echo "$OUTPUT" | grep -q "sorryAx"; then
+            echo "ERROR: sorryAx detected in kernel axiom audit!"
+            exit 1
+          fi
+          BAD_LINES=$(echo "$OUTPUT" | grep "depends on axioms:" | grep -v "\[propext, Classical.choice, Quot.sound\]" || true)
+          if [ -n "$BAD_LINES" ]; then
+            echo "ERROR: Unexpected axiom detected:"
+            echo "$BAD_LINES"
+            exit 1
+          fi

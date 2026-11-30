@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or the accompanying theorems, please cite it using the metadata below."
+title: "frob-pgrs-qecc-lean4: Lean 4 Formalization of Explicit Anti-Unitary NSC Matrices and Multi-Block Frobenius-Twisted PGRS Quantum Stabilizer Codes"
+type: software
+version: 1.0.0
+date-released: "2026-11-30"
+license: Apache-2.0
+repository-code: "https://github.com/ramuza0113-sketch/frob-pgrs-qecc-lean4"
+authors:
+  - family-names: Hashimoto
+    given-names: Katsutoshi
+    affiliation: "Independent Researcher, Kyoto, Japan"
+    orcid: "https://orcid.org/0009-0009-8292-5085"
+keywords:
+  - quantum error-correcting codes
+  - stabilizer codes
+  - matrix-product codes
+  - Non-Singular by Columns (NSC)
+  - projective generalized Reed-Solomon codes
+  - Hermitian self-orthogonal codes
+  - Lean 4
+  - Mathlib
+  - formal verification

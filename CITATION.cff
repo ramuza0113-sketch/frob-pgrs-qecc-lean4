@@ -3,6 +3,11 @@ message: "If you use this Lean 4 formalization or the accompanying theorems, ple
 title: "frob-pgrs-qecc-lean4: Lean 4 Formalization of Explicit Anti-Unitary NSC Matrices and Multi-Block Frobenius-Twisted PGRS Quantum Stabilizer Codes"
 type: software
 version: 1.0.0
+doi: "10.5281/zenodo.24674087"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24674086"
+    description: "Zenodo Concept DOI (all versions)"
 date-released: "2026-11-30"
 license: Apache-2.0
 repository-code: "https://github.com/ramuza0113-sketch/frob-pgrs-qecc-lean4"
